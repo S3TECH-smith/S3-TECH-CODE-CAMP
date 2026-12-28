@@ -1,0 +1,1 @@
+{"description":"S3 TECH CODE CAMP — beginner full-stack web development with a live Code Space playground. Static site, no build step.","name":"s3-tech-code-camp","private":true,"scripts":{"check":"node --check dist/js/data.js && node --check dist/js/app.js","start":"python3 -m http.server -d dist 8080"},"version":"1.0.0"}
