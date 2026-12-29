@@ -79,8 +79,12 @@ function lessonPage(id){
  var l=D.lessons.filter(function(x){return x.id===id;})[0]||D.lessons[0],t=track(l.track),p=progress();
  var codeLines=l.code.split('\n').map(function(line,i){return '<span class="ln">'+(i+1)+' </span>'+esc(line);}).join('\n');
  app.innerHTML='<button class="btn ghost" id="back">← '+esc(t.title)+'</button>'+
- '<p class="eyebrow" style="margin-top:18px">'+t.icon+' '+esc(t.title)+' · Lesson '+l.id+' of 50</p><h1 class="lesson-title">'+esc(l.title)+'</h1><div class="lesson-body">'+
- '<div class="callout start"><h3>🌱 Start here — no experience needed</h3><p><strong>'+esc(l.analogy)+'</strong></p><p>'+esc(l.why)+'</p></div>'+
+ '<div class="lesson-chips"><span class="lesson-chip track-chip" style="background:'+esc(t.color||'#f97316')+';color:'+esc(t.chipText||'#fff')+'">'+esc(t.chip||t.title)+'</span>'+
+ '<span class="lesson-chip">'+esc(l.level||'Beginner')+'</span><span class="lesson-chip">~'+(l.minutes||20)+' min</span></div>'+
+ '<h1 class="lesson-title">'+esc(l.title)+'</h1>'+
+ '<p class="lesson-intro">'+esc(l.intro||l.why)+'</p><div class="lesson-body">'+
+ '<div class="callout start"><h3>✨ Start here — no experience needed</h3><p>'+esc(l.start||l.why)+'</p>'+
+ '<p class="think-line"><strong>Think of it like this:</strong> '+esc(l.think||l.analogy)+'</p></div>'+
  (DIAGRAMS[l.track]||'')+
  '<h3>📚 Words to know</h3><div class="terms">'+l.terms.map(function(x){return '<span class="term"><b>'+esc(x.t)+'</b> — '+esc(x.d)+'</span>';}).join('')+'</div>'+
  '<h3>⌨️ The code</h3><pre class="code">'+codeLines+'</pre>'+

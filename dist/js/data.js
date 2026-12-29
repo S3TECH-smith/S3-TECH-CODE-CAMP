@@ -6,7 +6,10 @@ window.CAMP_DATA={
    "icon": "🧱",
    "tagline": "The skeleton of every web page",
    "mini": "Mini: personal profile page",
-   "big": "Big: multi-page portfolio site"
+   "big": "Big: multi-page portfolio site",
+   "chip": "HTML Foundations",
+   "color": "#f97316",
+   "chipText": "#fff"
   },
   {
    "id": "css",
@@ -14,7 +17,10 @@ window.CAMP_DATA={
    "icon": "🎨",
    "tagline": "Make it beautiful, responsive, alive",
    "mini": "Mini: styled profile card",
-   "big": "Big: responsive landing page"
+   "big": "Big: responsive landing page",
+   "chip": "CSS Styling",
+   "color": "#a855f7",
+   "chipText": "#fff"
   },
   {
    "id": "js",
@@ -22,7 +28,10 @@ window.CAMP_DATA={
    "icon": "⚡",
    "tagline": "Make pages think and react",
    "mini": "Mini: tip calculator",
-   "big": "Big: weather app using an API"
+   "big": "Big: weather app using an API",
+   "chip": "JavaScript",
+   "color": "#facc15",
+   "chipText": "#111827"
   },
   {
    "id": "python",
@@ -30,7 +39,10 @@ window.CAMP_DATA={
    "icon": "🐍",
    "tagline": "Friendly power for backend & automation",
    "mini": "Mini: number guessing game",
-   "big": "Big: Flask/FastAPI mini API"
+   "big": "Big: Flask/FastAPI mini API",
+   "chip": "Python",
+   "color": "#22c55e",
+   "chipText": "#052e16"
   },
   {
    "id": "react",
@@ -38,7 +50,10 @@ window.CAMP_DATA={
    "icon": "⚛️",
    "tagline": "Build interfaces from components",
    "mini": "Mini: counter component",
-   "big": "Big: task board UI"
+   "big": "Big: task board UI",
+   "chip": "React",
+   "color": "#22d3ee",
+   "chipText": "#082f49"
   },
   {
    "id": "node",
@@ -46,7 +61,10 @@ window.CAMP_DATA={
    "icon": "🛠️",
    "tagline": "Your own server and backend",
    "mini": "Mini: hello API server",
-   "big": "Big: REST API with auth"
+   "big": "Big: REST API with auth",
+   "chip": "Backend · Node",
+   "color": "#16a34a",
+   "chipText": "#fff"
   },
   {
    "id": "sql",
@@ -54,7 +72,10 @@ window.CAMP_DATA={
    "icon": "🗄️",
    "tagline": "Store and find data properly",
    "mini": "Mini: contacts table queries",
-   "big": "Big: blog database design"
+   "big": "Big: blog database design",
+   "chip": "SQL & Databases",
+   "color": "#3b82f6",
+   "chipText": "#fff"
   },
   {
    "id": "git",
@@ -62,14 +83,17 @@ window.CAMP_DATA={
    "icon": "🚀",
    "tagline": "Save versions, share, go live",
    "mini": "Mini: first repo + commits",
-   "big": "Big: deploy a site on Netlify"
+   "big": "Big: deploy a site on Netlify",
+   "chip": "Git & Deployment",
+   "color": "#ef4444",
+   "chipText": "#fff"
   }
  ],
  "lessons": [
   {
    "id": 1,
    "track": "html",
-   "title": "What is HTML? Your first page",
+   "title": "How the web works & your first page",
    "analogy": "HTML is the skeleton of a house — walls and rooms before paint.",
    "why": "Every website starts as HTML text the browser turns into a page.",
    "terms": [
@@ -98,7 +122,12 @@ window.CAMP_DATA={
    "mistake": "Writing <h1>Hello<h1> — second tag needs a slash.",
    "challenge": "Change the heading to your name and add a second paragraph.",
    "hint": "Copy the <p>...</p> line.",
-   "solution": "<h1>Hello, I am Ada</h1>\n<p>I am learning to code.</p>\n<p>Day one!</p>"
+   "solution": "<h1>Hello, I am Ada</h1>\n<p>I am learning to code.</p>\n<p>Day one!</p>",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "A browser asks a server for files; HTML describes the structure, CSS the look, JavaScript the behaviour. Every page starts with a doctype, a head (info about the page) and a body (what people see).",
+   "start": "Every website you have ever opened is built from files. When you tap a link, your browser (Chrome, Safari) asks another computer — a server — for those files, then draws them on your screen. HTML is the file that says what is on the page: headings, paragraphs, buttons, images. Without HTML there is nothing to style or make interactive, so this is always step one.",
+   "think": "Think of building a house. HTML is the skeleton and walls — it decides where the rooms are before any paint, furniture or decoration goes in."
   },
   {
    "id": 2,
@@ -127,7 +156,12 @@ window.CAMP_DATA={
    "mistake": "Using <br> everywhere instead of paragraphs.",
    "challenge": "Write h1, h2 and a paragraph about your goal.",
    "hint": "Follow the example order.",
-   "solution": "<h1>My Goal</h1><h2>Why</h2><p>To build apps.</p>"
+   "solution": "<h1>My Goal</h1><h2>Why</h2><p>To build apps.</p>",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "h1 to h6 give your page structure for readers and Google. In this lesson you will learn heading, semantic, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. h1 to h6 give your page structure for readers and Google. The key words in this lesson are heading, semantic — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Only one h1 per page is best practice.",
+   "think": "Headings are newspaper headlines — biggest first."
   },
   {
    "id": 3,
@@ -155,7 +189,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting quotes around the URL.",
    "challenge": "Add a link to your favourite site.",
    "hint": "href holds the full https address.",
-   "solution": "<a href=\"https://youtube.com\">YouTube</a>"
+   "solution": "<a href=\"https://youtube.com\">YouTube</a>",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Links connect pages; images make pages human. In this lesson you will learn href, alt, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. Links connect pages; images make pages human. The key words in this lesson are href, alt — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Always write alt text — screen readers need it.",
+   "think": "A link is a door; an image is a picture on the wall."
   },
   {
    "id": 4,
@@ -187,7 +226,12 @@ window.CAMP_DATA={
    "mistake": "Putting text directly inside ul without li.",
    "challenge": "Make a list of 4 skills you want.",
    "hint": "One li per skill.",
-   "solution": "<ul><li>HTML</li><li>CSS</li><li>JS</li><li>Python</li></ul>"
+   "solution": "<ul><li>HTML</li><li>CSS</li><li>JS</li><li>Python</li></ul>",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Use ul/ol for lists, table only for real grid data. In this lesson you will learn ul, li, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. Use ul/ol for lists, table only for real grid data. The key words in this lesson are ul, li — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: li must live inside ul or ol.",
+   "think": "A list is a shopping list; a table is a timetable grid."
   },
   {
    "id": 5,
@@ -218,7 +262,12 @@ window.CAMP_DATA={
    "mistake": "Using type=text for passwords — use type=password.",
    "challenge": "Add a password field and a message textarea.",
    "hint": "<textarea></textarea> is multi-line.",
-   "solution": "<input type=\"password\">\n<textarea placeholder=\"Message\"></textarea>"
+   "solution": "<input type=\"password\">\n<textarea placeholder=\"Message\"></textarea>",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Forms collect names, emails, messages — every login uses one. In this lesson you will learn input, label, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. Forms collect names, emails, messages — every login uses one. The key words in this lesson are input, label — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: type=email gives free validation on phones.",
+   "think": "A form is a paper questionnaire the browser can submit."
   },
   {
    "id": 6,
@@ -247,7 +296,12 @@ window.CAMP_DATA={
    "mistake": "Nesting footer inside header by accident.",
    "challenge": "Build header, main with h1, footer with your name.",
    "hint": "Copy the skeleton.",
-   "solution": "<header>Logo</header><main><h1>Hi</h1></main><footer>Smith</footer>"
+   "solution": "<header>Logo</header><main><h1>Hi</h1></main><footer>Smith</footer>",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "header/nav/main/footer help browsers, Google and accessibility. In this lesson you will learn semantic, nav, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. header/nav/main/footer help browsers, Google and accessibility. The key words in this lesson are semantic, nav — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Use main once per page.",
+   "think": "Semantic tags are labelled rooms: kitchen, bedroom, porch."
   },
   {
    "id": 7,
@@ -279,7 +333,12 @@ window.CAMP_DATA={
    "mistake": "Copying code you cannot explain.",
    "challenge": "Finish your profile, then run it in Code Space.",
    "hint": "Use every tag from this track once.",
-   "solution": "A complete profile page with header/main/footer."
+   "solution": "A complete profile page with header/main/footer.",
+   "level": "Advanced",
+   "minutes": 25,
+   "intro": "Combine headings, image, list, links and form into one page. In this lesson you will learn portfolio, section, see working code, and try it yourself in the Code Space.",
+   "start": "HTML is where every page begins, so take this slowly and type every example yourself. Combine headings, image, list, links and form into one page. The key words in this lesson are portfolio, section — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Structure first, styling next track.",
+   "think": "Now you assemble the whole house."
   },
   {
    "id": 8,
@@ -307,7 +366,12 @@ window.CAMP_DATA={
    "mistake": "Writing color = blue instead of color: blue.",
    "challenge": "Make h1 blue and paragraphs grey.",
    "hint": "color: ...;",
-   "solution": "h1{color:blue} p{color:gray}"
+   "solution": "h1{color:blue} p{color:gray}",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Selectors pick elements; declarations style them. In this lesson you will learn selector, declaration, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Selectors pick elements; declarations style them. The key words in this lesson are selector, declaration — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: End each declaration with a semicolon.",
+   "think": "CSS is paint and furniture for the HTML house."
   },
   {
    "id": 9,
@@ -336,7 +400,12 @@ window.CAMP_DATA={
    "mistake": "Too many fonts looks messy; use 1-2.",
    "challenge": "Style a heading + paragraph your way.",
    "hint": "Try font-weight:700.",
-   "solution": "h1{font-weight:700;color:#1d4ed8}"
+   "solution": "h1{font-weight:700;color:#1d4ed8}",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Font size, weight, spacing and color decide readability. In this lesson you will learn hex, rem, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Font size, weight, spacing and color decide readability. The key words in this lesson are hex, rem — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Use rem so text scales nicely.",
+   "think": "Typography is the voice of your page."
   },
   {
    "id": 10,
@@ -368,7 +437,12 @@ window.CAMP_DATA={
    "mistake": "Confusing padding with margin.",
    "challenge": "Make a card with padding and rounded corners.",
    "hint": "border-radius rounds corners.",
-   "solution": ".card{padding:20px;border-radius:12px;background:#eff6ff}"
+   "solution": ".card{padding:20px;border-radius:12px;background:#eff6ff}",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Spacing bugs almost always live in the box model. In this lesson you will learn padding, margin, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Spacing bugs almost always live in the box model. The key words in this lesson are padding, margin — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Add box-sizing: border-box globally.",
+   "think": "Every element is a box: content, padding, border, margin — like a parcel with bubble wrap."
   },
   {
    "id": 11,
@@ -395,7 +469,12 @@ window.CAMP_DATA={
    "mistake": "Putting display:flex on children instead of parent.",
    "challenge": "Center a box both ways with flex.",
    "hint": "justify + align center.",
-   "solution": ".wrap{display:flex;justify-content:center;align-items:center;height:200px}"
+   "solution": ".wrap{display:flex;justify-content:center;align-items:center;height:200px}",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Nav bars, cards rows and centering become easy. In this lesson you will learn flex container, justify-content, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Nav bars, cards rows and centering become easy. The key words in this lesson are flex container, justify-content — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Flex works on the parent, children follow.",
+   "think": "Flexbox lines items up like people in a row you can space out."
   },
   {
    "id": 12,
@@ -422,7 +501,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting gap makes cards touch.",
    "challenge": "Make a 2-column grid of 4 boxes.",
    "hint": "repeat(2,1fr).",
-   "solution": ".grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}"
+   "solution": ".grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Galleries and dashboards love grid. In this lesson you will learn grid-template-columns, fr, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Galleries and dashboards love grid. The key words in this lesson are grid-template-columns, fr — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: 1fr 1fr 1fr = three equal columns.",
+   "think": "Grid is graph paper — rows and columns you design."
   },
   {
    "id": 13,
@@ -452,7 +536,12 @@ window.CAMP_DATA={
    "mistake": "Designing desktop-only then shrinking.",
    "challenge": "Make grid 1 column under 640px.",
    "hint": "Use max-width media query.",
-   "solution": "@media(max-width:640px){.grid{grid-template-columns:1fr}}"
+   "solution": "@media(max-width:640px){.grid{grid-template-columns:1fr}}",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Most visitors are on phones — design mobile first. In this lesson you will learn media query, breakpoint, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Most visitors are on phones — design mobile first. The key words in this lesson are media query, breakpoint — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Test at 360px wide — real phones.",
+   "think": "Your page must dress for phone, tablet and desktop."
   },
   {
    "id": 14,
@@ -480,7 +569,12 @@ window.CAMP_DATA={
    "mistake": "Animating width causes jank.",
    "challenge": "Add hover lift to a card.",
    "hint": "transition + transform.",
-   "solution": ".card{transition:.25s}.card:hover{transform:scale(1.03)}"
+   "solution": ".card{transition:.25s}.card:hover{transform:scale(1.03)}",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Small hover effects make buttons feel alive. In this lesson you will learn transition, transform, see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Small hover effects make buttons feel alive. The key words in this lesson are transition, transform — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Animate transform/opacity — they are fast.",
+   "think": "Motion guides the eye like a wave of the hand."
   },
   {
    "id": 15,
@@ -509,7 +603,12 @@ window.CAMP_DATA={
    "mistake": "Hard-coding same color 50 times.",
    "challenge": "Create --brand and use it on h1 and button.",
    "hint": "var(--brand).",
-   "solution": ":root{--brand:#2563eb} h1{color:var(--brand)}"
+   "solution": ":root{--brand:#2563eb} h1{color:var(--brand)}",
+   "level": "Advanced",
+   "minutes": 25,
+   "intro": "Variables make theme switching (like this site) easy. In this lesson you will learn variable, var(), see working code, and try it yourself in the Code Space.",
+   "start": "CSS is what turns a plain page into something people enjoy looking at, so small styling choices matter a lot here. Variables make theme switching (like this site) easy. The key words in this lesson are variable, var() — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Change variables, whole theme follows.",
+   "think": "CSS variables are named paint pots you reuse everywhere."
   },
   {
    "id": 16,
@@ -537,7 +636,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting quotes makes JS hunt for a variable.",
    "challenge": "Log your name and age.",
    "hint": "console.log('...')",
-   "solution": "console.log('Smith', 25);"
+   "solution": "console.log('Smith', 25);",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "console.log prints messages so you can see your code think. In this lesson you will learn console, statement, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. console.log prints messages so you can see your code think. The key words in this lesson are console, statement — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Strings use quotes; numbers do not.",
+   "think": "JS is the electricity — it makes the house do things."
   },
   {
    "id": 17,
@@ -567,7 +671,12 @@ window.CAMP_DATA={
    "mistake": "Reassigning a const throws an error.",
    "challenge": "Make price and quantity, log total.",
    "hint": "Multiply them.",
-   "solution": "const price=500; const qty=3; console.log(price*qty);"
+   "solution": "const price=500; const qty=3; console.log(price*qty);",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Store names, scores, prices and reuse them. In this lesson you will learn let, const, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Store names, scores, prices and reuse them. The key words in this lesson are let, const — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Prefer const; use let when value changes.",
+   "think": "Variables are labelled boxes holding values."
   },
   {
    "id": 18,
@@ -596,7 +705,12 @@ window.CAMP_DATA={
    "mistake": "Mixing quotes inside strings carelessly.",
    "challenge": "Greet with name and city using template literal.",
    "hint": "Backtick string.",
-   "solution": "const n='Smith'; console.log(`Hi ${n}`);"
+   "solution": "const n='Smith'; console.log(`Hi ${n}`);",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "JS treats '5' and 5 very differently. In this lesson you will learn string, boolean, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. JS treats '5' and 5 very differently. The key words in this lesson are string, boolean — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Template literals use backticks and ${}.",
+   "think": "Types are kinds of stuff: text, numbers, true/false."
   },
   {
    "id": 19,
@@ -625,7 +739,12 @@ window.CAMP_DATA={
    "mistake": "Using = inside if assigns instead of compares.",
    "challenge": "Check if score >= 50 prints Pass else Fail.",
    "hint": "if/else.",
-   "solution": "const s=70; console.log(s>=50?'Pass':'Fail');"
+   "solution": "const s=70; console.log(s>=50?'Pass':'Fail');",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Decisions: logged in? passed? discount? In this lesson you will learn condition, === , see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Decisions: logged in? passed? discount? The key words in this lesson are condition, ===  — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Use === not == for comparisons.",
+   "think": "Conditionals are traffic lights — go one way or another."
   },
   {
    "id": 20,
@@ -654,7 +773,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting i++ in while loops.",
    "challenge": "Print even numbers 2 to 10.",
    "hint": "i += 2.",
-   "solution": "for(let i=2;i<=10;i+=2) console.log(i);"
+   "solution": "for(let i=2;i<=10;i+=2) console.log(i);",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Process lists without copying code 100 times. In this lesson you will learn iteration, counter, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Process lists without copying code 100 times. The key words in this lesson are iteration, counter — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: i++ means i = i + 1.",
+   "think": "A loop is a washing machine cycle — repeat until done."
   },
   {
    "id": 21,
@@ -684,7 +808,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting return gives undefined.",
    "challenge": "Write add(a,b) returning sum.",
    "hint": "return a+b.",
-   "solution": "function add(a,b){return a+b} console.log(add(2,3));"
+   "solution": "function add(a,b){return a+b} console.log(add(2,3));",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Write once, call many times with different ingredients. In this lesson you will learn parameter, return, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Write once, call many times with different ingredients. The key words in this lesson are parameter, return — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: return sends value out; console.log just shows.",
+   "think": "A function is a recipe you can cook again and again."
   },
   {
    "id": 22,
@@ -713,7 +842,12 @@ window.CAMP_DATA={
    "mistake": "skills[3] is undefined when length is 3.",
    "challenge": "Log second skill and user level.",
    "hint": "Index 1.",
-   "solution": "console.log(skills[1], user.level);"
+   "solution": "console.log(skills[1], user.level);",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Real data arrives as arrays of objects. In this lesson you will learn array, object, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Real data arrives as arrays of objects. The key words in this lesson are array, object — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: First index is 0, not 1.",
+   "think": "Arrays are shopping lists; objects are ID cards with fields."
   },
   {
    "id": 23,
@@ -743,7 +877,12 @@ window.CAMP_DATA={
    "mistake": "Wrong id selector = null error.",
    "challenge": "Make a counter button +1 each click.",
    "hint": "Keep a count variable.",
-   "solution": "let c=0; btn.onclick=()=>msg.textContent=++c;"
+   "solution": "let c=0; btn.onclick=()=>msg.textContent=++c;",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Buttons, menus, forms — all DOM + events. In this lesson you will learn DOM, event, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. Buttons, menus, forms — all DOM + events. The key words in this lesson are DOM, event — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: querySelector uses CSS selector syntax.",
+   "think": "The DOM is the page as objects JS can grab and change."
   },
   {
    "id": 24,
@@ -774,7 +913,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting await logs a Promise.",
    "challenge": "Fetch a joke API and log it (in Code Space).",
    "hint": "await fetch then .json().",
-   "solution": "See lesson code with a real public API URL."
+   "solution": "See lesson code with a real public API URL.",
+   "level": "Advanced",
+   "minutes": 25,
+   "intro": "APIs give weather, jokes, exchange rates and more. In this lesson you will learn API, Promise, see working code, and try it yourself in the Code Space.",
+   "start": "JavaScript is what makes a page react, calculate and change, so understanding this lesson unlocks real interactivity. APIs give weather, jokes, exchange rates and more. The key words in this lesson are API, Promise — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: await only inside async functions.",
+   "think": "fetch is ordering food — you wait, then it arrives."
   },
   {
    "id": 25,
@@ -802,7 +946,12 @@ window.CAMP_DATA={
    "mistake": "Missing closing quote.",
    "challenge": "Print your name and dream job.",
    "hint": "Two print lines.",
-   "solution": "print('Smith'); print('Developer')"
+   "solution": "print('Smith'); print('Developer')",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Great first language and backend powerhouse. In this lesson you will learn print, syntax, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Great first language and backend powerhouse. The key words in this lesson are print, syntax — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: No semicolons needed.",
+   "think": "Python reads almost like English — print() speaks."
   },
   {
    "id": 26,
@@ -830,7 +979,12 @@ window.CAMP_DATA={
    "mistake": "Adding text + number errors.",
    "challenge": "Ask age, print age next year.",
    "hint": "int(age)+1.",
-   "solution": "age=int(input('Age? ')); print(age+1)"
+   "solution": "age=int(input('Age? ')); print(age+1)",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Programs become conversations. In this lesson you will learn input, f-string, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Programs become conversations. The key words in this lesson are input, f-string — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: input always returns text (string).",
+   "think": "input() asks the user a question."
   },
   {
    "id": 27,
@@ -860,7 +1014,12 @@ window.CAMP_DATA={
    "mistake": "Mixing tabs and spaces.",
    "challenge": "Print 1..10, skip 5 with continue.",
    "hint": "if i==5: continue.",
-   "solution": "for i in range(1,11):\n if i==5: continue\n print(i)"
+   "solution": "for i in range(1,11):\n if i==5: continue\n print(i)",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Decisions and repetition, cleanly. In this lesson you will learn elif, range, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Decisions and repetition, cleanly. The key words in this lesson are elif, range — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Indent blocks with 4 spaces.",
+   "think": "Same traffic lights, Python style with colons."
   },
   {
    "id": 28,
@@ -890,7 +1049,12 @@ window.CAMP_DATA={
    "mistake": "IndexError when index too big.",
    "challenge": "Make dict of you, print one value.",
    "hint": "user['name'].",
-   "solution": "me={'name':'Smith'}; print(me['name'])"
+   "solution": "me={'name':'Smith'}; print(me['name'])",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Organise data and reuse code. In this lesson you will learn list, dict, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Organise data and reuse code. The key words in this lesson are list, dict — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: append adds to list end.",
+   "think": "Lists are shelves; dicts are labelled drawers."
   },
   {
    "id": 29,
@@ -922,7 +1086,12 @@ window.CAMP_DATA={
    "mistake": "Bare except hides real bugs.",
    "challenge": "Use random to roll a dice.",
    "hint": "random.randint(1,6).",
-   "solution": "import random; print(random.randint(1,6))"
+   "solution": "import random; print(random.randint(1,6))",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Read files, handle errors, import power. In this lesson you will learn module, try/except, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Read files, handle errors, import power. The key words in this lesson are module, try/except — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: import at top of file.",
+   "think": "Modules are toolboxes others built for you."
   },
   {
    "id": 30,
@@ -954,7 +1123,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting self in method def.",
    "challenge": "Make Product class with price.",
    "hint": "Store in __init__.",
-   "solution": "class Product:\n def __init__(s,n,p): s.n,s.p=n,p"
+   "solution": "class Product:\n def __init__(s,n,p): s.n,s.p=n,p",
+   "level": "Intermediate",
+   "minutes": 25,
+   "intro": "Model users, products, accounts. In this lesson you will learn class, self, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. Model users, products, accounts. The key words in this lesson are class, self — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: __init__ runs on creation.",
+   "think": "A class is a cookie cutter; objects are cookies."
   },
   {
    "id": 31,
@@ -985,7 +1159,12 @@ window.CAMP_DATA={
    "mistake": "Exposing debug mode in production.",
    "challenge": "Add /about route returning your name.",
    "hint": "Copy @app.get pattern.",
-   "solution": "@app.get('/about')\ndef about(): return {'name':'Smith'}"
+   "solution": "@app.get('/about')\ndef about(): return {'name':'Smith'}",
+   "level": "Advanced",
+   "minutes": 25,
+   "intro": "APIs, dashboards, automation backends. In this lesson you will learn route, endpoint, see working code, and try it yourself in the Code Space.",
+   "start": "Python reads almost like plain English, which makes it perfect for learning programming ideas without fighting the language. APIs, dashboards, automation backends. The key words in this lesson are route, endpoint — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Return dicts — framework makes JSON.",
+   "think": "Flask/FastAPI turn Python into a web server."
   },
   {
    "id": 32,
@@ -1014,7 +1193,12 @@ window.CAMP_DATA={
    "mistake": "Returning two root elements without wrapper.",
    "challenge": "Make a Footer component.",
    "hint": "function Footer(){return ...}",
-   "solution": "function Footer(){return <footer>© S3</footer>}"
+   "solution": "function Footer(){return <footer>© S3</footer>}",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Reuse buttons, cards, navbars everywhere. In this lesson you will learn component, JSX, see working code, and try it yourself in the Code Space.",
+   "start": "React is how modern frontends are built from reusable pieces, so this lesson is a step toward real apps. Reuse buttons, cards, navbars everywhere. The key words in this lesson are component, JSX — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Component names start Capital.",
+   "think": "Components are LEGO bricks for interfaces."
   },
   {
    "id": 33,
@@ -1044,7 +1228,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting braces around numbers.",
    "challenge": "Card with name and role props.",
    "hint": "Two props.",
-   "solution": "function Card({name,role}){return <p>{name}: {role}</p>}"
+   "solution": "function Card({name,role}){return <p>{name}: {role}</p>}",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "One card component, many products. In this lesson you will learn props, destructuring, see working code, and try it yourself in the Code Space.",
+   "start": "React is how modern frontends are built from reusable pieces, so this lesson is a step toward real apps. One card component, many products. The key words in this lesson are props, destructuring — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Props are read-only.",
+   "think": "Props are ingredients handed to a recipe."
   },
   {
    "id": 34,
@@ -1072,7 +1261,12 @@ window.CAMP_DATA={
    "mistake": "count++ does not re-render.",
    "challenge": "Toggle dark/light text with state.",
    "hint": "Boolean state.",
-   "solution": "const [dark,setDark]=useState(false);"
+   "solution": "const [dark,setDark]=useState(false);",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Counters, toggles, forms all need state. In this lesson you will learn state, hook, see working code, and try it yourself in the Code Space.",
+   "start": "React is how modern frontends are built from reusable pieces, so this lesson is a step toward real apps. Counters, toggles, forms all need state. The key words in this lesson are state, hook — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Never mutate state directly; use setter.",
+   "think": "State is component memory that re-renders UI."
   },
   {
    "id": 35,
@@ -1099,7 +1293,12 @@ window.CAMP_DATA={
    "mistake": "Missing key warning in console.",
    "challenge": "Map 3 projects to cards.",
    "hint": "projects.map(p=>...)",
-   "solution": "{projects.map(p=><div key={p.id}>{p.name}</div>)}"
+   "solution": "{projects.map(p=><div key={p.id}>{p.name}</div>)}",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Real apps are mostly lists of data. In this lesson you will learn key, controlled input, see working code, and try it yourself in the Code Space.",
+   "start": "React is how modern frontends are built from reusable pieces, so this lesson is a step toward real apps. Real apps are mostly lists of data. The key words in this lesson are key, controlled input — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Keys help React track items.",
+   "think": "Render lists by mapping data to components."
   },
   {
    "id": 36,
@@ -1128,7 +1327,12 @@ window.CAMP_DATA={
    "mistake": "Infinite loop when deps wrong.",
    "challenge": "Explain when effect with [id] reruns.",
    "hint": "When id changes.",
-   "solution": "It reruns whenever id changes."
+   "solution": "It reruns whenever id changes.",
+   "level": "Advanced",
+   "minutes": 20,
+   "intro": "Load API data, set titles, subscribe. In this lesson you will learn useEffect, router, see working code, and try it yourself in the Code Space.",
+   "start": "React is how modern frontends are built from reusable pieces, so this lesson is a step toward real apps. Load API data, set titles, subscribe. The key words in this lesson are useEffect, router — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Empty [] = run once on mount.",
+   "think": "useEffect runs side effects after render."
   },
   {
    "id": 37,
@@ -1156,7 +1360,12 @@ window.CAMP_DATA={
    "mistake": "Using window in Node errors.",
    "challenge": "Print a greeting with your name.",
    "hint": "console.log.",
-   "solution": "console.log('S3 Tech server starting');"
+   "solution": "console.log('S3 Tech server starting');",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Your WhatsApp bot already runs on Node! In this lesson you will learn runtime, npm, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. Your WhatsApp bot already runs on Node! The key words in this lesson are runtime, npm — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Same JS, new superpowers: files, servers.",
+   "think": "Node lets JS leave the browser and run anywhere."
   },
   {
    "id": 38,
@@ -1186,7 +1395,12 @@ window.CAMP_DATA={
    "mistake": "Port already in use error.",
    "challenge": "Add /about route.",
    "hint": "app.get('/about',...).",
-   "solution": "app.get('/about',(q,s)=>s.send('About S3'));"
+   "solution": "app.get('/about',(q,s)=>s.send('About S3'));",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "APIs in a few lines. In this lesson you will learn route, middleware, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. APIs in a few lines. The key words in this lesson are route, middleware — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: app.listen starts the server.",
+   "think": "Express is a receptionist routing visitors to handlers."
   },
   {
    "id": 39,
@@ -1215,7 +1429,12 @@ window.CAMP_DATA={
    "mistake": "Sending HTML where JSON expected.",
    "challenge": "POST /api/users echo body.",
    "hint": "express.json() middleware.",
-   "solution": "app.use(express.json()); app.post('/api/users',(q,s)=>s.status(201).json(q.body));"
+   "solution": "app.use(express.json()); app.post('/api/users',(q,s)=>s.status(201).json(q.body));",
+   "level": "Beginner",
+   "minutes": 20,
+   "intro": "Frontend and backend speak JSON. In this lesson you will learn JSON, status code, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. Frontend and backend speak JSON. The key words in this lesson are JSON, status code — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Use correct status codes.",
+   "think": "REST is a menu: GET read, POST create, PUT update, DELETE remove."
   },
   {
    "id": 40,
@@ -1243,7 +1462,12 @@ window.CAMP_DATA={
    "mistake": "String-building SQL queries.",
    "challenge": "Explain why ? placeholders are safer.",
    "hint": "They separate code from data.",
-   "solution": "Placeholders prevent injection attacks."
+   "solution": "Placeholders prevent injection attacks.",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Users, orders, posts live in DB. In this lesson you will learn query, ORM, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. Users, orders, posts live in DB. The key words in this lesson are query, ORM — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Use parameterised queries — stop SQL injection.",
+   "think": "Backend + database = memory that survives restarts."
   },
   {
    "id": 41,
@@ -1271,7 +1495,12 @@ window.CAMP_DATA={
    "mistake": "Logging passwords.",
    "challenge": "List 3 auth rules from lesson.",
    "hint": "Hash, expire, env secret.",
-   "solution": "Hash passwords; expire tokens; secrets in env."
+   "solution": "Hash passwords; expire tokens; secrets in env.",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Never store plain passwords. Ever. In this lesson you will learn hash, JWT, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. Never store plain passwords. Ever. The key words in this lesson are hash, JWT — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Hash + salt with bcrypt.",
+   "think": "Auth proves who you are; hashing protects passwords."
   },
   {
    "id": 42,
@@ -1299,7 +1528,12 @@ window.CAMP_DATA={
    "mistake": "Committing .env to GitHub.",
    "challenge": "Write .gitignore line for .env.",
    "hint": "Just .env.",
-   "solution": ".env"
+   "solution": ".env",
+   "level": "Advanced",
+   "minutes": 25,
+   "intro": "Tokens and DB URLs never go in code/GitHub. In this lesson you will learn env var, CORS, see working code, and try it yourself in the Code Space.",
+   "start": "This is backend territory: the server side that powers logins, data and APIs behind the scenes. Tokens and DB URLs never go in code/GitHub. The key words in this lesson are env var, CORS — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: .env locally, host settings in production.",
+   "think": "Env vars are secret notes the server reads at start."
   },
   {
    "id": 43,
@@ -1329,7 +1563,12 @@ window.CAMP_DATA={
    "mistake": "Storing lists in one cell.",
    "challenge": "Design products table columns.",
    "hint": "id,name,price,stock.",
-   "solution": "id, name, price, stock, created_at"
+   "solution": "id, name, price, stock, created_at",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Users table: id, name, email per row. In this lesson you will learn row, primary key, see working code, and try it yourself in the Code Space.",
+   "start": "Databases are where apps keep their memory, and SQL is the language you use to ask them questions. Users table: id, name, email per row. The key words in this lesson are row, primary key — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Every table needs a primary key.",
+   "think": "A table is a spreadsheet with strict rules."
   },
   {
    "id": 44,
@@ -1358,7 +1597,12 @@ window.CAMP_DATA={
    "mistake": "Forgetting WHERE updates everyone.",
    "challenge": "Users named Smith, sorted.",
    "hint": "WHERE name='Smith'.",
-   "solution": "SELECT * FROM users WHERE name='Smith' ORDER BY id;"
+   "solution": "SELECT * FROM users WHERE name='Smith' ORDER BY id;",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Filter, sort, limit results. In this lesson you will learn WHERE, ORDER BY, see working code, and try it yourself in the Code Space.",
+   "start": "Databases are where apps keep their memory, and SQL is the language you use to ask them questions. Filter, sort, limit results. The key words in this lesson are WHERE, ORDER BY — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: SELECT * is fine learning, name columns in apps.",
+   "think": "SELECT asks questions of your data."
   },
   {
    "id": 45,
@@ -1386,7 +1630,12 @@ window.CAMP_DATA={
    "mistake": "DELETE without WHERE empties table.",
    "challenge": "Delete user id 5 safely.",
    "hint": "WHERE id=5.",
-   "solution": "DELETE FROM users WHERE id=5;"
+   "solution": "DELETE FROM users WHERE id=5;",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "The four things every app does to data. In this lesson you will learn INSERT, UPDATE, see working code, and try it yourself in the Code Space.",
+   "start": "Databases are where apps keep their memory, and SQL is the language you use to ask them questions. The four things every app does to data. The key words in this lesson are INSERT, UPDATE — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Always WHERE on UPDATE/DELETE.",
+   "think": "CRUD: create, read, update, delete."
   },
   {
    "id": 46,
@@ -1415,7 +1664,12 @@ window.CAMP_DATA={
    "mistake": "Joining without ON explodes rows.",
    "challenge": "Blog: posts + authors join.",
    "hint": "posts.author_id=users.id.",
-   "solution": "SELECT posts.title, users.name FROM posts JOIN users ON posts.author_id=users.id;"
+   "solution": "SELECT posts.title, users.name FROM posts JOIN users ON posts.author_id=users.id;",
+   "level": "Advanced",
+   "minutes": 20,
+   "intro": "Orders know user_id; JOIN shows names. In this lesson you will learn foreign key, JOIN, see working code, and try it yourself in the Code Space.",
+   "start": "Databases are where apps keep their memory, and SQL is the language you use to ask them questions. Orders know user_id; JOIN shows names. The key words in this lesson are foreign key, JOIN — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Design relationships before code.",
+   "think": "JOIN stitches tables like matching puzzle pieces."
   },
   {
    "id": 47,
@@ -1444,7 +1698,12 @@ window.CAMP_DATA={
    "mistake": "Committing .env secrets.",
    "challenge": "Write a good commit message example.",
    "hint": "Verb + what.",
-   "solution": "Add login form validation"
+   "solution": "Add login form validation",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Commit snapshots you can return to. In this lesson you will learn repo, commit, see working code, and try it yourself in the Code Space.",
+   "start": "Git is your safety net as a developer: it saves versions of your work so you can experiment without fear. Commit snapshots you can return to. The key words in this lesson are repo, commit — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Commit small and often, clear messages.",
+   "think": "Git is a time machine for code."
   },
   {
    "id": 48,
@@ -1474,7 +1733,12 @@ window.CAMP_DATA={
    "mistake": "Editing same lines = merge conflict.",
    "challenge": "Name a branch for dark mode.",
    "hint": "feature/dark-mode.",
-   "solution": "feature/dark-mode"
+   "solution": "feature/dark-mode",
+   "level": "Beginner",
+   "minutes": 15,
+   "intro": "Experiment safely, merge when ready. In this lesson you will learn branch, merge, see working code, and try it yourself in the Code Space.",
+   "start": "Git is your safety net as a developer: it saves versions of your work so you can experiment without fear. Experiment safely, merge when ready. The key words in this lesson are branch, merge — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Branch per feature.",
+   "think": "Branches are parallel drafts of your project."
   },
   {
    "id": 49,
@@ -1502,7 +1766,12 @@ window.CAMP_DATA={
    "mistake": "Force-pushing shared branches.",
    "challenge": "Steps to push a new project.",
    "hint": "remote, push.",
-   "solution": "git remote add origin URL; git push -u origin main"
+   "solution": "git remote add origin URL; git push -u origin main",
+   "level": "Intermediate",
+   "minutes": 20,
+   "intro": "Push to share, pull to sync, PR to review. In this lesson you will learn remote, pull request, see working code, and try it yourself in the Code Space.",
+   "start": "Git is your safety net as a developer: it saves versions of your work so you can experiment without fear. Push to share, pull to sync, PR to review. The key words in this lesson are remote, pull request — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Public repos showcase your skill.",
+   "think": "GitHub is your code's online home and portfolio."
   },
   {
    "id": 50,
@@ -1531,7 +1800,12 @@ window.CAMP_DATA={
    "mistake": "Uploading zip instead of linking repo.",
    "challenge": "Write netlify.toml for dist.",
    "hint": "publish = dist.",
-   "solution": "[build]\npublish=\"dist\""
+   "solution": "[build]\npublish=\"dist\"",
+   "level": "Advanced",
+   "minutes": 20,
+   "intro": "Your Code Camp goes live this way. In this lesson you will learn publish dir, auto-deploy, see working code, and try it yourself in the Code Space.",
+   "start": "Git is your safety net as a developer: it saves versions of your work so you can experiment without fear. Your Code Camp goes live this way. The key words in this lesson are publish dir, auto-deploy — do not worry about memorising them yet, just notice them as they appear in the code below. Read the example once, then run it in the Code Space and change one small thing at a time. That is how this starts to feel natural. One thing to hold onto: Check deploy log when builds fail.",
+   "think": "Connect repo once; every push auto-deploys."
   }
  ],
  "projects": [

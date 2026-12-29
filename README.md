@@ -49,3 +49,8 @@ Note: Python in Code Space loads the Pyodide engine from a CDN on first Run, so 
 ## Updating lessons
 
 Edit `dist/js/data.js` (tracks, lessons, projects), commit, push — Netlify redeploys automatically.
+
+
+## Remove the "Powered by Netlify" badge
+
+The badge that can cover the bottom navigation in a browser is injected by Netlify — it is not in this code, and it will not appear inside a Median.co app built from the Netlify URL. To remove it from the website too: Netlify dashboard → your site → **Site configuration → General → "Powered by Netlify" badge** (or Project configuration → General) → turn the badge off, then redeploy. The bottom nav also has extra padding so labels stay visible even while the badge is on.
