@@ -10,7 +10,7 @@ function track(id){return D.tracks.filter(function(t){return t.id===id;})[0];}
 function lessonsOf(id){return D.lessons.filter(function(l){return l.track===id;});}
 /* theme */
 var toggle=document.getElementById('themeToggle');
-function paintTheme(){var dark=document.documentElement.dataset.theme==='dark';toggle.textContent=dark?'☀️ White':'🌙 Dark';}
+function paintTheme(){var dark=document.documentElement.dataset.theme==='dark';toggle.setAttribute('aria-pressed',dark?'true':'false');toggle.setAttribute('aria-label',dark?'Switch to white theme':'Switch to dark theme');}
 toggle.addEventListener('click',function(){var next=document.documentElement.dataset.theme==='dark'?'white':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem(LS.theme,next);}catch(e){}paintTheme();});
 paintTheme();
 /* router */
@@ -36,7 +36,7 @@ function home(){
  '<p>Full-stack web development for absolute beginners — HTML, CSS proper styling, JavaScript, Python, React, Node, SQL and Git. 8 tracks, 50 lessons, 9 projects, and a live Code Space to run your code.</p>'+
  '<button class="btn" id="startBtn">▶ Start Lesson 1</button><button class="btn ghost" id="csBtn">&lt;/&gt; Open Code Space</button>'+
  '<div class="progress-wrap"><strong>Your progress: '+done+' / '+D.lessons.length+' lessons ('+pct+'%)</strong>'+bar(pct)+'</div></section>'+
- '<h2 class="section">Choose your track</h2><p class="muted">Start at HTML and go in order — each track builds on the last.</p>'+
+ '<h2 class="section">Choose your track</h2><p class="page-sub">Start at HTML and go in order — each track builds on the last.</p>'+
  '<div class="grid">'+D.tracks.map(trackCard).join('')+'</div>'+
  '<h2 class="section">How it works</h2><div class="diagram"><span>📖 Read the lesson</span>→<span>💡 Understand the analogy</span>→<span>⌨️ Try it in Code Space</span>→<span>🎯 Do the challenge</span>→<span>✅ Tick it done</span></div>';
  document.getElementById('startBtn').onclick=function(){go('lesson',1);};
@@ -49,12 +49,12 @@ function trackCard(t){
 }
 function bindCards(){app.querySelectorAll('[data-track]').forEach(function(b){b.onclick=function(){go('track',b.dataset.track);};});}
 function tracks(){
- app.innerHTML='<h2 class="section">All tracks</h2><p class="muted">Beginner → advanced. HTML and CSS first, then JavaScript, Python, and full-stack.</p><div class="grid">'+D.tracks.map(trackCard).join('')+'</div>';
+ app.innerHTML='<h1 class="page-title">Learn</h1><p class="page-sub">Beginner → advanced. HTML and CSS first, then JavaScript, Python, and full-stack.</p><div class="grid">'+D.tracks.map(trackCard).join('')+'</div>';
  bindCards();
 }
 function trackPage(id){
  var t=track(id),ls=lessonsOf(id),p=progress();
- app.innerHTML='<button class="btn ghost" id="back">← All tracks</button><h2 class="section">'+t.icon+' '+esc(t.title)+'</h2><p class="muted">'+esc(t.tagline)+' · '+esc(t.mini)+' · '+esc(t.big)+'</p>'+
+ app.innerHTML='<button class="btn ghost" id="back">← Learn</button><h1 class="page-title">'+t.icon+' '+esc(t.title)+'</h1><p class="page-sub">'+esc(t.tagline)+' · '+esc(t.mini)+' · '+esc(t.big)+'</p>'+
  ls.map(function(l,i){return '<button class="lesson-row" data-lesson="'+l.id+'"><span class="num">'+(i+1)+'</span><span><strong>'+esc(l.title)+'</strong><br><span class="muted">Lesson '+l.id+' of 50</span></span><span class="done">'+(p[l.id]?'✅':'○')+'</span></button>';}).join('');
  document.getElementById('back').onclick=function(){go('tracks');};
  app.querySelectorAll('[data-lesson]').forEach(function(b){b.onclick=function(){go('lesson',+b.dataset.lesson);};});
@@ -67,7 +67,7 @@ function lessonPage(id){
  var l=D.lessons.filter(function(x){return x.id===id;})[0]||D.lessons[0],t=track(l.track),p=progress();
  var codeLines=l.code.split('\n').map(function(line,i){return '<span class="ln">'+(i+1)+' </span>'+esc(line);}).join('\n');
  app.innerHTML='<button class="btn ghost" id="back">← '+esc(t.title)+'</button>'+
- '<p class="eyebrow" style="margin-top:14px">'+t.icon+' '+esc(t.title)+' · Lesson '+l.id+' of 50</p><h2 class="section" style="margin-top:2px">'+esc(l.title)+'</h2>'+
+ '<p class="eyebrow" style="margin-top:18px">'+t.icon+' '+esc(t.title)+' · Lesson '+l.id+' of 50</p><h1 class="lesson-title">'+esc(l.title)+'</h1><div class="lesson-body">'+
  '<div class="callout start"><h3>🌱 Start here — no experience needed</h3><p><strong>'+esc(l.analogy)+'</strong></p><p>'+esc(l.why)+'</p></div>'+
  (DIAGRAMS[l.track]||'')+
  '<h3>📚 Words to know</h3><div class="terms">'+l.terms.map(function(x){return '<span class="term"><b>'+esc(x.t)+'</b> — '+esc(x.d)+'</span>';}).join('')+'</div>'+
@@ -81,7 +81,7 @@ function lessonPage(id){
  '<button class="btn ghost reveal" id="hintBtn">Show hint</button><p id="hint" class="hidden">💡 '+esc(l.hint)+'</p>'+
  '<button class="btn ghost reveal" id="solBtn">Show solution</button><pre class="code hidden" id="sol">'+esc(l.solution)+'</pre></div>'+
  '<label class="checkline"><input type="checkbox" id="doneBox" '+(p[l.id]?'checked':'')+'> I finished this lesson ✅</label>'+
- '<div class="pager">'+(l.id>1?'<button class="btn ghost" id="prev">← Previous</button>':'<span></span>')+(l.id<50?'<button class="btn" id="next">Next lesson →</button>':'<button class="btn" id="next">🎓 See projects</button>')+'</div>';
+ '<div class="pager">'+(l.id>1?'<button class="btn ghost" id="prev">← Previous</button>':'<span></span>') +(l.id<50?'<button class="btn" id="next">Next lesson →</button>':'<button class="btn" id="next">🎓 See projects</button>')+'</div></div>';
  document.getElementById('back').onclick=function(){go('track',l.track);};
  document.getElementById('tryBtn').onclick=function(){go('playground',{lesson:l});};
  document.getElementById('hintBtn').onclick=function(){document.getElementById('hint').classList.toggle('hidden');};
@@ -90,10 +90,44 @@ function lessonPage(id){
  var prev=document.getElementById('prev');if(prev)prev.onclick=function(){go('lesson',l.id-1);};
  document.getElementById('next').onclick=function(){if(l.id<50)go('lesson',l.id+1);else go('projects');};
 }
+function projectLevel(i){return i<3?'Beginner':i<6?'Intermediate':'Advanced';}
+function projectSkills(p){
+ var map={'HTML':'Semantic tags, headings, links, images, page structure',
+ 'CSS':'Flexbox, Grid, responsive design, spacing, typography',
+ 'JavaScript':'Variables, functions, events, maths logic',
+ 'JavaScript + DOM':'DOM selection, events, arrays, localStorage',
+ 'JS + API':'Fetch, JSON, async/await, error handling',
+ 'HTML/CSS/JS':'Layout, components, search/filter, responsive UI',
+ 'CSS/JS':'Product grids, cart state, totals, UI polish',
+ 'Node/SQL/React':'REST APIs, auth, databases, React components',
+ 'Everything':'Planning, full-stack build, deployment, shipping'};
+ return map[p.stack]||p.stack;
+}
+function projectSteps(p){
+ return [
+  'Plan it: write down what "'+p.title+'" must do, in plain English, before any code.',
+  'Sketch the layout on paper — header, main sections, buttons — then build the HTML structure first.',
+  'Build the core with '+p.stack+': '+p.desc,
+  'Test it like a user: click everything, try empty/wrong input, check it on a small phone screen.',
+  'Polish: spacing, colours, readable text, and one small delight (hover effect, animation or empty-state message).',
+  'Ship it: commit to GitHub, deploy (e.g. Netlify), and share the live link.'
+ ];
+}
 function projects(){
- app.innerHTML='<h2 class="section">🏗️ Project ladder</h2><p class="muted">Nine projects, each one bigger. Finish a rung, tick your lessons, climb.</p><div class="grid">'+
- D.projects.map(function(p,i){return '<div class="card"><div class="icon">'+(i+1)+'️⃣</div><h3>'+esc(p.title)+'</h3><p><span class="chip">'+esc(p.stack)+'</span></p><p>'+esc(p.desc)+'</p></div>';}).join('')+'</div>'+
- '<p style="text-align:center;margin-top:24px"><button class="btn" id="csBtn2">&lt;/&gt; Start building in Code Space</button></p>';
+ app.innerHTML='<h1 class="page-title">Projects</h1><p class="page-sub">Nine projects, each one bigger. Finish a rung, tick your lessons, climb.</p><div class="project-list">'+
+ D.projects.map(function(p,i){
+  var title=(i===D.projects.length-1)?'Capstone — Ship Something Real':p.title;
+  return '<article class="project-card"><div class="project-head"><div class="project-num" aria-hidden="true">'+(i+1)+'</div><div>'+
+  '<h3>'+esc(title)+'</h3><p class="project-meta">'+projectLevel(i)+' · '+esc(p.stack)+'</p></div></div>'+
+  '<p class="project-desc">'+esc(p.desc)+'</p>'+
+  '<p class="project-skills"><strong>Skills:</strong> '+esc(projectSkills(p))+'</p>'+
+  '<button class="steps-btn" data-steps="'+i+'" aria-expanded="false">Build steps</button>'+
+  '<ol class="project-steps hidden" id="steps-'+i+'">'+projectSteps(p).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></article>';
+ }).join('')+'</div>'+
+ '<p style="margin-top:28px"><button class="btn" id="csBtn2">&lt;/&gt; Start building in Code Space</button></p>';
+ app.querySelectorAll('[data-steps]').forEach(function(b){b.onclick=function(){
+   var el=document.getElementById('steps-'+b.dataset.steps),open=el.classList.toggle('hidden')===false;
+   b.setAttribute('aria-expanded',open?'true':'false');b.textContent=open?'Hide steps':'Build steps';};});
  document.getElementById('csBtn2').onclick=function(){go('playground');};
 }
 /* ---------- Code Space ---------- */
