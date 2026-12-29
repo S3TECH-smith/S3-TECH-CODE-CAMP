@@ -11,7 +11,19 @@ function lessonsOf(id){return D.lessons.filter(function(l){return l.track===id;}
 /* theme */
 var toggle=document.getElementById('themeToggle');
 function paintTheme(){var dark=document.documentElement.dataset.theme==='dark';toggle.setAttribute('aria-pressed',dark?'true':'false');toggle.setAttribute('aria-label',dark?'Switch to white theme':'Switch to dark theme');}
-toggle.addEventListener('click',function(){var next=document.documentElement.dataset.theme==='dark'?'white':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem(LS.theme,next);}catch(e){}paintTheme();});
+var themeTimer=null;
+toggle.addEventListener('click',function(){
+ var root=document.documentElement,next=root.dataset.theme==='dark'?'white':'dark';
+ root.classList.add('theme-switching');
+ requestAnimationFrame(function(){requestAnimationFrame(function(){
+  root.dataset.theme=next;
+  root.style.backgroundColor=next==='dark'?'#050d1f':'#ffffff';
+  try{localStorage.setItem(LS.theme,next);}catch(e){}
+  paintTheme();
+  clearTimeout(themeTimer);
+  themeTimer=setTimeout(function(){root.classList.remove('theme-switching');},320);
+ });});
+});
 paintTheme();
 /* router */
 var view={name:'home'};

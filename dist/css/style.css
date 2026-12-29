@@ -1,21 +1,23 @@
 :root{
   --blue:#2563eb;--blue2:#1d4ed8;--blue-bright:#3b82f6;--sky:#eff6ff;
   --ink:#0b1a33;--muted:#5b6b82;--bg:#ffffff;--card:#f7faff;--card2:#ffffff;
-  --line:#d7e3f5;--soft:#f1f6ff;--nav-bg:rgba(255,255,255,.96);--nav-muted:#64748b;
+  --line:#d7e3f5;--soft:#f1f6ff;--nav-bg:#ffffff;--nav-muted:#64748b;
   --radius:16px;
 }
 html[data-theme="dark"]{
   --ink:#ffffff;--muted:#9db1d1;--bg:#050d1f;--card:#0a1834;--card2:#0a1834;
-  --line:#22365e;--soft:#08142c;--sky:#0d2148;--nav-bg:rgba(5,13,31,.97);--nav-muted:#8fa3c4;
+  --line:#22365e;--soft:#08142c;--sky:#0d2148;--nav-bg:#050d1f;--nav-muted:#8fa3c4;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+html{scroll-behavior:auto;background:var(--bg);overscroll-behavior-y:none}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="white"]{color-scheme:light}
+body{margin:0;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:calc(132px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
 button{font:inherit;cursor:pointer;color:inherit}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue-bright);outline-offset:2px}
 
 /* Header — matches Space screenshot */
-.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1024px;margin:0 auto;padding:22px 24px 14px;background:var(--bg)}
+.topbar{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1024px;margin:0 auto;padding:22px 24px 14px;background:var(--bg)}
 .brand{display:flex;align-items:center;gap:14px;background:none;border:0;padding:0;text-align:left;min-width:0}
 .logo{flex:none;width:52px;height:52px;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:800;font-size:19px;letter-spacing:-1px;border-radius:14px}
 .brand-text{display:flex;flex-direction:column;line-height:1.2;min-width:0}
@@ -47,7 +49,7 @@ html[data-theme="white"] .btn.ghost{color:var(--blue2);border-color:#b9cdf2}
 .progress-wrap{margin-top:26px}
 .progress-wrap strong{font-size:16px}
 .bar{height:12px;background:var(--soft);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:8px}
-.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#0ea5e9);border-radius:999px;transition:width .4s}
+.bar>i{display:block;height:100%;background:var(--blue);border-radius:999px}
 
 /* Cards (tracks) */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px}
@@ -108,7 +110,7 @@ pre.code .ln{color:#5b7bb4;user-select:none}
 .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
 
 /* Code Space — always dark blue */
-.codespace{background:linear-gradient(160deg,#081233,#0a1e52 60%,#0b2a6b);color:#e0eaff;border-radius:var(--radius);padding:26px;border:1px solid #22365e}
+.codespace{background:#081a45;color:#e0eaff;border-radius:var(--radius);padding:26px;border:1px solid #22365e}
 .codespace h2{margin:0 0 6px;color:#fff;font-size:clamp(30px,6vw,40px);font-weight:800}
 .codespace .muted{color:#a9bde8}
 .cs-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
@@ -127,11 +129,11 @@ pre.code .ln{color:#5b7bb4;user-select:none}
 #consoleOut{background:#02081f;color:#86efac;border:1px solid #27408f;border-radius:16px;padding:14px;min-height:90px;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;font-size:15px;overflow-x:auto;margin-top:6px}
 
 /* Footer + bottom nav */
-.footer{max-width:1024px;margin:10px auto 0;padding:26px 24px 10px;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
+.footer{max-width:1024px;margin:10px auto 0;padding:26px 24px 34px;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
 .footer p{margin:0}
-.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:space-around;background:var(--nav-bg);border-top:1px solid var(--line);padding:10px 8px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(10px)}
-.bottom-nav button{flex:1;max-width:180px;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:var(--nav-muted);font-size:14px;font-weight:600;padding:6px 4px;border-radius:16px}
-.bottom-nav svg{width:26px;height:26px}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:space-around;background:var(--nav-bg);border-top:1px solid var(--line);padding:8px 6px calc(30px + env(safe-area-inset-bottom))}
+.bottom-nav button{flex:1;max-width:180px;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:var(--nav-muted);font-size:13px;font-weight:600;line-height:1.2;padding:4px 2px;border-radius:16px;white-space:nowrap}
+.bottom-nav svg{width:24px;height:24px;flex:none}
 .bottom-nav button.active{color:var(--blue-bright)}
 @media(max-width:560px){
   .topbar{padding:18px 18px 10px}main{padding:8px 18px 36px}.footer{padding-left:18px;padding-right:18px}
@@ -140,3 +142,7 @@ pre.code .ln{color:#5b7bb4;user-select:none}
   .bottom-nav button{font-size:13px}
 }
 @media(min-width:881px){.bottom-nav{justify-content:center;gap:24px}}
+
+/* Smooth theme switch (applied briefly by JS, never during scroll) */
+html.theme-switching body,html.theme-switching .topbar,html.theme-switching .bottom-nav,html.theme-switching .card,html.theme-switching .hero,html.theme-switching .callout,html.theme-switching .lesson-row,html.theme-switching .project-card,html.theme-switching .theme-toggle{transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+@media(prefers-reduced-motion:reduce){html.theme-switching body,html.theme-switching .topbar,html.theme-switching .bottom-nav,html.theme-switching .card,html.theme-switching .hero,html.theme-switching .callout,html.theme-switching .lesson-row,html.theme-switching .project-card,html.theme-switching .theme-toggle{transition:none}}
